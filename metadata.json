@@ -1,0 +1,6 @@
+{
+  "name": "智能家居控制中心",
+  "description": "基于STM32与WS63星闪技术的现代智能化家居控制中心，具备高保真2D户型图、实时传感器监测、环境趋势分析及设备控制功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
